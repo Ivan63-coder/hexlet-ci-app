@@ -12,5 +12,5 @@ jobs:
         run: mise run setup
       - name: Lint
         run: mise run lint
-      - name:  Test
+      - name: Test
         run: mise run test
