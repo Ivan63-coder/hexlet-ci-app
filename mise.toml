@@ -2,6 +2,7 @@
 # задаёт packageManager в package.json: pnpm сам переключается на неё и
 # записывает её в лок, поэтому здесь только мажор.
 [tools]
+python = "3.14"
 betterleaks = "latest"
 "github:agent-sh/agnix" = "latest"
 hk = "2"
@@ -44,3 +45,6 @@ run = "hk check --all"
 [tasks.fix]
 description = "Применить автоисправления"
 run = "hk fix --all"
+
+[tasks.serve-demo]
+run = "python demo-server.ry"
