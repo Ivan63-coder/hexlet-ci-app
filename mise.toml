@@ -47,7 +47,7 @@ description = "Применить автоисправления"
 run = "hk fix --all"
 
 [tasks.serve-demo]
-run = "python demo-server.ry"
+run = "python demo-server.py"
 
 [settings]
 lockfile = false
